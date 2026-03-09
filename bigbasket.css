@@ -1,0 +1,634 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 100px;
+    width: 100vw;
+    border-bottom: solid 0.4px gray;
+    position: fixed;
+    top: 0px;
+    background-color: white;
+}
+
+section {
+    height: 50%;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    margin-left: 130px;
+
+
+}
+
+#logo {
+    display: grid;
+    grid-template-columns: auto auto auto;
+
+}
+
+#logo img {
+    border-radius: 2px;
+}
+
+#logo b {
+    color: red;
+}
+
+#ba {
+    margin-left: -45px;
+}
+
+#ba2 {
+    /* margin-top: -30px; */
+    font-size: 9px;
+    color: blue;
+}
+
+.search input {
+    height: 31px;
+    width: 700px;
+    border: 1px solid rgb(60, 60, 243);
+    border-radius: 4px 4px;
+    font-size: 12px;
+}
+
+#button button {
+    width: 180px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(218, 214, 214);
+}
+
+#Login button {
+    width: 130px;
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+
+}
+
+#icon {
+    height: 30px;
+    width: 30px;
+    background-color: rgb(251, 155, 155);
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#icon .back {
+    height: 25px;
+    width: 25px;
+    background-color: rgb(237, 66, 66);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.nav2 .div1 button {
+    width: 140px;
+    height: 30px;
+    background-color: rgb(15, 97, 15);
+    font-family: sans-serif;
+    color: white;
+    font-weight: bolder;
+}
+
+.nav2 .div7 button {
+    width: 100px;
+    height: 30px;
+    background-color: rgb(254, 250, 250);
+    font-family: sans-serif;
+    font-size: 10px;
+    border: none;
+}
+
+.body {
+    height: 50px;
+    width: 85%;
+    margin-top: 140px;
+    padding-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.body button {
+    height: 50px;
+    width: 150px;
+    font-weight: bolder;
+    border-radius: 6px;
+    border: none;
+}
+
+.body .div2 button {
+    background-color: rgb(2, 2, 39);
+    color: white;
+}
+
+.body .div3 button {
+    background-color: rgb(54, 83, 11);
+    color: white;
+}
+
+.p1 {
+    height: 470px;
+    width: 250px;
+    position: absolute;
+    z-index: -2;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: -25px;
+}
+
+.a1 {
+    height: 530px;
+    width: 80%;
+    margin-top: 50px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: rgb(246, 243, 243);
+
+}
+
+.a1 h1 {
+    height: 30px;
+    width: 80%;
+    padding-top: 5px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a1 h3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a1 div p {
+    margin-top: 20px;
+    border-radius: 8px;
+    height: 200px;
+    width: 200px;
+    border: 2px solid gray;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a1 div h4 {
+    margin-top: 20px;
+    border: 2px solid green;
+    width: 60px;
+    font-size: 13px;
+    color: white;
+    background-color: rgb(11, 86, 11);
+    border-top-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    position: absolute;
+}
+
+.a1 div .min {
+    margin-left: 110PX;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(239, 239, 66);
+}
+
+.a1 i {
+    height: 30px;
+    width: 30px;
+    border: 2px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border-radius: 4px;
+}
+
+.a1 .in {
+    height: 30px;
+    width: 200px;
+    background-color: rgb(201, 248, 201);
+    color: white;
+}
+
+.a1 .inp {
+    height: 30px;
+    width: 200px;
+}
+
+.a1 .add {
+    border: 2px solid rgb(249, 73, 73);
+    width: 160px;
+    height: 30px;
+    margin-left: 40px;
+    margin-top: -0px;
+    border-radius: 4px;
+    color: red;
+    font-weight: bold;
+
+}
+
+.a1 .last {
+    width: 200px;
+    height: 30px;
+    background-color: rgb(212, 234, 178);
+    border-radius: 5px;
+}
+
+.a2 {
+    height: 530px;
+    width: 80%;
+    margin-top: 630px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: rgb(246, 243, 243);
+
+}
+
+.a2 h1 {
+    padding-top: 5px;
+    padding-left: 30px;
+}
+
+.a2 h3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a2 div p {
+    margin-top: 20px;
+    border-radius: 8px;
+    height: 200px;
+    width: 200px;
+    border: 2px solid gray;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: absolute; */
+}
+
+.a2 div h4 {
+    margin-top: 20px;
+    border: 2px solid green;
+    width: 60px;
+    font-size: 13px;
+    color: white;
+    background-color: rgb(11, 86, 11);
+    border-top-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    position: absolute;
+}
+
+.a2 div .min {
+    margin-left: 110PX;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(239, 239, 66);
+}
+
+.a2 i {
+    height: 30px;
+    width: 30px;
+    border: 2px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border-radius: 4px;
+}
+
+.a2 .in {
+    height: 30px;
+    width: 200px;
+    background-color: rgb(201, 248, 201);
+    color: white;
+}
+
+.a2 .inp {
+    height: 30px;
+    width: 200px;
+}
+
+.a2 .add {
+    border: 2px solid rgb(249, 73, 73);
+    width: 160px;
+    height: 30px;
+    margin-left: 40px;
+    margin-top: -0px;
+    border-radius: 4px;
+    color: red;
+    font-weight: bold;
+
+}
+
+.a2 .last {
+    width: 200px;
+    height: 30px;
+    background-color: rgb(212, 234, 178);
+    border-radius: 5px;
+}
+
+.a3 {
+    height: 300px;
+    width: 80%;
+    margin-top: 1210px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a3 img {
+    border-radius: 20px;
+}
+
+.a3 h1 {
+    padding-top: 5px;
+    padding-left: 30px;
+
+}
+
+.a3 h3 {
+    padding-top: 5px;
+    column-gap: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.a4 {
+    height: 300px;
+    width: 80%;
+    margin-top: 1510px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a4 img {
+    border-radius: 20px;
+}
+
+.a4 h1 {
+    padding-top: 5px;
+    padding-left: 30px;
+
+}
+
+.a4 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a5 {
+    height: 300px;
+    width: 80%;
+    margin-top: 1810px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a5 img {
+    border-radius: 20px;
+}
+
+.a5 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a5 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a6 {
+    height: 300px;
+    width: 80%;
+    margin-top: 2030px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a6 img {
+    border-radius: 20px;
+}
+
+.a6 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a6 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a7 {
+    height: 300px;
+    width: 80%;
+    margin-top: 2230px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a7 img {
+    border-radius: 20px;
+}
+
+.a7 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a7 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a8 {
+    height: 300px;
+    width: 80%;
+    margin-top: 2500px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a8 img {
+    border-radius: 20px;
+}
+
+.a8 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a8 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a9 {
+    height: 300px;
+    width: 80%;
+    margin-top: 2790px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a9 img {
+    border-radius: 20px;
+}
+
+.a9 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a9 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.a10 {
+    height: 300px;
+    width: 80%;
+    margin-top: 3000px;
+    margin-left: 100px;
+    position: absolute;
+    z-index: -5;
+    background-color: white;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.a10 img {
+    border-radius: 20px;
+}
+
+.a10 h1 {
+    padding-top: 5px;
+    padding-left: 20px;
+
+}
+
+.a10 h3 {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+#last{
+    height: 300px;
+    width: 80%;
+    margin-top: 3280px;
+    margin-left: 200px;
+}
+#last img{
+    border-radius: 30px;
+
+}
+
+
+.footer{
+    height: 400px;
+    width: 100%;
+    margin-top: 200px;
+    position: absolute;
+    background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    align-content: center;
+}
+
+.footer .div3 button{
+    margin-top: 100px;
+    margin-left: 1000px;
+}
